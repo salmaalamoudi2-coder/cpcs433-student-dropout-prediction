@@ -1,0 +1,201 @@
+{
+  "overall": {
+    "SVM": {
+      "Accuracy": 0.7627118644067796,
+      "Balanced accuracy": 0.6822249317833254,
+      "Macro precision": 0.7045799052872367,
+      "Macro recall": 0.6822249317833254,
+      "Macro F1": 0.6898586885839252,
+      "Weighted F1": 0.7537202799705375,
+      "ROC-AUC (macro, one-vs-rest)": 0.8839441277466022,
+      "Training time (s)": 1.9707006329999786,
+      "Tuning time (s)": 128.5334727269999,
+      "Prediction time, 885 students (s)": 0.07801034399994933
+    },
+    "ANN": {
+      "Accuracy": 0.7446327683615819,
+      "Balanced accuracy": 0.7101748628885926,
+      "Macro precision": 0.7049283154121864,
+      "Macro recall": 0.7101748628885926,
+      "Macro F1": 0.7020615293973691,
+      "Weighted F1": 0.7537084432083956,
+      "ROC-AUC (macro, one-vs-rest)": 0.8791300906635672,
+      "Training time (s)": 0.7682688550000876,
+      "Tuning time (s)": 16.50309135700013,
+      "Prediction time, 885 students (s)": 0.0009379299999636714
+    }
+  },
+  "per_class": [
+    {
+      "model": "SVM",
+      "class": "Dropout",
+      "precision": 0.7908745247148289,
+      "recall": 0.7323943661971831,
+      "f1": 0.7605118829981719
+    },
+    {
+      "model": "SVM",
+      "class": "Enrolled",
+      "precision": 0.512,
+      "recall": 0.4025157232704403,
+      "f1": 0.4507042253521127
+    },
+    {
+      "model": "SVM",
+      "class": "Graduate",
+      "precision": 0.8108651911468813,
+      "recall": 0.9117647058823529,
+      "f1": 0.858359957401491
+    },
+    {
+      "model": "ANN",
+      "class": "Dropout",
+      "precision": 0.8104838709677419,
+      "recall": 0.7077464788732394,
+      "f1": 0.7556390977443609
+    },
+    {
+      "model": "ANN",
+      "class": "Enrolled",
+      "precision": 0.4423963133640553,
+      "recall": 0.6037735849056604,
+      "f1": 0.5106382978723404
+    },
+    {
+      "model": "ANN",
+      "class": "Graduate",
+      "precision": 0.861904761904762,
+      "recall": 0.8190045248868778,
+      "f1": 0.839907192575406
+    }
+  ],
+  "mcnemar": {
+    "both_correct": 615,
+    "both_wrong": 166,
+    "only_svm_correct": 60,
+    "only_ann_correct": 44,
+    "p_value": 0.1409562882123081,
+    "agreement": 0.8689265536723164
+  },
+  "shared_errors_by_class": {
+    "Dropout": 69,
+    "Enrolled": 62,
+    "Graduate": 35
+  },
+  "matched_imbalance": [
+    {
+      "model": "SVM",
+      "setting": "No imbalance handling",
+      "accuracy": 0.7627118644067796,
+      "macro_f1": 0.6898586885839252,
+      "recall_Dropout": 0.7323943661971831,
+      "recall_Enrolled": 0.4025157232704403,
+      "recall_Graduate": 0.9117647058823529
+    },
+    {
+      "model": "SVM",
+      "setting": "With imbalance handling",
+      "accuracy": 0.7435028248587571,
+      "macro_f1": 0.7070341066901094,
+      "recall_Dropout": 0.676056338028169,
+      "recall_Enrolled": 0.6729559748427673,
+      "recall_Graduate": 0.8122171945701357
+    },
+    {
+      "model": "ANN",
+      "setting": "No imbalance handling",
+      "accuracy": 0.7706214689265537,
+      "macro_f1": 0.6979939686778597,
+      "recall_Dropout": 0.7746478873239436,
+      "recall_Enrolled": 0.39622641509433965,
+      "recall_Graduate": 0.9027149321266968
+    },
+    {
+      "model": "ANN",
+      "setting": "With imbalance handling",
+      "accuracy": 0.7446327683615819,
+      "macro_f1": 0.7020615293973691,
+      "recall_Dropout": 0.7077464788732394,
+      "recall_Enrolled": 0.6037735849056604,
+      "recall_Graduate": 0.8190045248868778
+    }
+  ],
+  "permutation_importance": {
+    "SVM": {
+      "Curricular units 2nd sem (approved)": 0.2109448991111563,
+      "Curricular units 1st sem (approved)": 0.11335303362042877,
+      "Curricular units 2nd sem (enrolled)": 0.03429871421752456,
+      "Tuition fees up to date": 0.028782881894983015,
+      "Age at enrollment": 0.009541246936275217,
+      "Curricular units 2nd sem (grade)": 0.007843540740050536,
+      "Curricular units 2nd sem (credited)": 0.005340322528227215,
+      "Unemployment rate": 0.004801375215916925,
+      "Mother's qualification": 0.00461104455716479,
+      "Curricular units 1st sem (enrolled)": 0.004359324210823645,
+      "GDP": 0.003450065588518325,
+      "Curricular units 2nd sem (evaluations)": 0.002952228397156442,
+      "Scholarship holder": 0.0029317282626599274,
+      "Father's occupation": 0.002187839747098008,
+      "Curricular units 1st sem (without evaluations)": 0.0021861910807960292,
+      "Mother's occupation": 0.001671190855573701,
+      "Curricular units 1st sem (evaluations)": 0.00163417461887988,
+      "Curricular units 2nd sem (without evaluations)": 0.001236480687412189,
+      "Marital status": 0.0010704083636204676,
+      "Curricular units 1st sem (credited)": 0.0007359507236752716,
+      "International": 0.000497548078273058,
+      "Nacionality": 0.000497548078273058,
+      "Inflation rate": 0.0003776028012251964,
+      "Educational special needs": 0.00029099724034422627,
+      "Daytime/evening attendance": 0.0001218835514849137,
+      "Debtor": -0.0005251747924416184,
+      "Displaced": -0.0009524569189917509,
+      "Gender": -0.0013390554367753494,
+      "Father's qualification": -0.001517604730882849,
+      "Previous qualification": -0.002108430279595086,
+      "Admission grade": -0.0032884221583224906,
+      "Previous qualification (grade)": -0.003731377375171241,
+      "Course": -0.0037657224814893198,
+      "Application mode": -0.0048387868417635645,
+      "Curricular units 1st sem (grade)": -0.005313316315391758,
+      "Application order": -0.007197154824405338
+    },
+    "ANN": {
+      "Curricular units 2nd sem (approved)": 0.20640203367222298,
+      "Curricular units 1st sem (approved)": 0.11086615829104429,
+      "Curricular units 2nd sem (enrolled)": 0.020634590231200588,
+      "Tuition fees up to date": 0.028009271177579474,
+      "Age at enrollment": 0.008375938708300213,
+      "Curricular units 2nd sem (grade)": 0.04272899478723654,
+      "Curricular units 2nd sem (credited)": 0.0022974893686268706,
+      "Unemployment rate": 0.014302742106881261,
+      "Mother's qualification": -0.0009279238043206183,
+      "Curricular units 1st sem (enrolled)": 0.01832084071265966,
+      "GDP": 0.006136335226520284,
+      "Curricular units 2nd sem (evaluations)": 0.01369318935038416,
+      "Scholarship holder": 0.0023625628563772373,
+      "Father's occupation": 0.014528830275632643,
+      "Curricular units 1st sem (without evaluations)": 0.0009930387661031491,
+      "Mother's occupation": 0.006283615107746754,
+      "Curricular units 1st sem (evaluations)": 0.010069667652009806,
+      "Curricular units 2nd sem (without evaluations)": 0.001154391186044801,
+      "Marital status": -0.00042051472071351624,
+      "Curricular units 1st sem (credited)": 0.0036139457512417207,
+      "International": -0.0003327749584389972,
+      "Nacionality": -0.002637972563263902,
+      "Inflation rate": 0.004284246421871962,
+      "Educational special needs": 0.001114197052976451,
+      "Daytime/evening attendance": 0.0033162594855801752,
+      "Debtor": 0.006166478064268799,
+      "Displaced": -0.0029723561640518925,
+      "Gender": 0.0006378689287996342,
+      "Father's qualification": 0.011213204302254998,
+      "Previous qualification": 0.005896264971009968,
+      "Admission grade": 0.0055326293275812285,
+      "Previous qualification (grade)": -0.0002077604413636691,
+      "Course": 0.024313477925798965,
+      "Application mode": -0.0018876105532041666,
+      "Curricular units 1st sem (grade)": -0.001989765405469912,
+      "Application order": 0.0013408825826752625
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "model": "SVM",
+  "best_params": {
+    "C": 100,
+    "class_weight": null,
+    "gamma": 0.001,
+    "kernel": "rbf"
+  },
+  "cv_macro_f1": 0.7209168075520289,
+  "n_candidates": 58,
+  "search_time_s": 128.5334727269999,
+  "baseline_test": {
+    "accuracy": 0.7706214689265537,
+    "balanced_accuracy": 0.6820512085671299,
+    "macro_precision": 0.7208716895739796,
+    "macro_recall": 0.6820512085671299,
+    "macro_f1": 0.6927322677322677,
+    "weighted_f1": 0.7570094312467194
+  },
+  "train": {
+    "accuracy": 0.817745125741735,
+    "balanced_accuracy": 0.7446077711331771,
+    "macro_precision": 0.7878245077407119,
+    "macro_recall": 0.7446077711331771,
+    "macro_f1": 0.7594234809587851,
+    "weighted_f1": 0.8092909560935121
+  },
+  "test": {
+    "accuracy": 0.7627118644067796,
+    "balanced_accuracy": 0.6822249317833254,
+    "macro_precision": 0.7045799052872367,
+    "macro_recall": 0.6822249317833254,
+    "macro_f1": 0.6898586885839252,
+    "weighted_f1": 0.7537202799705375
+  },
+  "per_class": {
+    "Dropout": {
+      "precision": 0.7908745247148289,
+      "recall": 0.7323943661971831,
+      "f1-score": 0.7605118829981719,
+      "support": 284.0
+    },
+    "Enrolled": {
+      "precision": 0.512,
+      "recall": 0.4025157232704403,
+      "f1-score": 0.4507042253521127,
+      "support": 159.0
+    },
+    "Graduate": {
+      "precision": 0.8108651911468813,
+      "recall": 0.9117647058823529,
+      "f1-score": 0.858359957401491,
+      "support": 442.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      208,
+      38,
+      38
+    ],
+    [
+      39,
+      64,
+      56
+    ],
+    [
+      16,
+      23,
+      403
+    ]
+  ],
+  "train_time_s": 1.9707006329999786,
+  "predict_time_s": 0.07801034399994933,
+  "n_support_vectors": 1636,
+  "kernel_best": [
+    {
+      "param_kernel": "rbf",
+      "mean_test_score": "0.7209168075520289"
+    },
+    {
+      "param_kernel": "linear",
+      "mean_test_score": "0.7175597885189398"
+    }
+  ],
+  "class_weight_ablation": [
+    {
+      "class_weight": "None",
+      "accuracy": 0.7627118644067796,
+      "macro_f1": 0.6898586885839252,
+      "recall_Dropout": 0.7323943661971831,
+      "recall_Enrolled": 0.4025157232704403,
+      "recall_Graduate": 0.9117647058823529
+    },
+    {
+      "class_weight": "balanced",
+      "accuracy": 0.7435028248587571,
+      "macro_f1": 0.7070341066901094,
+      "recall_Dropout": 0.676056338028169,
+      "recall_Enrolled": 0.6729559748427673,
+      "recall_Graduate": 0.8122171945701357
+    }
+  ]
+}

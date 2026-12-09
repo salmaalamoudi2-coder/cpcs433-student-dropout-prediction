@@ -1,0 +1,37 @@
+{
+  "results_percent": {
+    "linear": {
+      "Accuracy": 77.6491,
+      "Precision": 73.1379,
+      "Recall": 69.2584,
+      "F1-score": 70.3072
+    },
+    "rbf": {
+      "Accuracy": 77.8471,
+      "Precision": 72.8726,
+      "Recall": 69.8196,
+      "F1-score": 70.7711
+    },
+    "poly": {
+      "Accuracy": 77.4515,
+      "Precision": 73.3573,
+      "Recall": 68.1402,
+      "F1-score": 69.415
+    }
+  },
+  "best_params": {
+    "linear": {
+      "C": 1
+    },
+    "rbf": {
+      "C": 10,
+      "gamma": 0.01
+    },
+    "poly": {
+      "C": 0.1,
+      "degree": 2,
+      "gamma": 0.1
+    }
+  },
+  "selected_kernel": "rbf"
+}

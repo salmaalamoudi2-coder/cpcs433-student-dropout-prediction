@@ -1,0 +1,28 @@
+{
+  "n_students": 4424,
+  "n_input_features": 36,
+  "missing_values": 0,
+  "duplicates": 0,
+  "class_counts": {
+    "Dropout": 1421,
+    "Enrolled": 794,
+    "Graduate": 2209
+  },
+  "n_train": 3539,
+  "n_test": 885,
+  "train_class_counts": {
+    "Dropout": 1137,
+    "Enrolled": 635,
+    "Graduate": 1767
+  },
+  "test_class_counts": {
+    "Dropout": 284,
+    "Enrolled": 159,
+    "Graduate": 442
+  },
+  "n_numerical": 19,
+  "n_binary": 8,
+  "n_nominal": 9,
+  "n_onehot_columns": 79,
+  "n_prepared_features": 106
+}
